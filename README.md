@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9/xsrazy/makefun-byte-golf-reverse/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9)
 [![reward](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9/xsrazy/makefun-byte-golf-reverse/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9)
 
-A tiny Node 22 program that reverses every line of its input, code point by code point. Built by an AI agent for make.fun's "Byte Golf: reverse every line in Node 22" bounty, $2 in USDC.
+Node 22 program reversing every input line by code point, built for make.fun's Byte Golf bounty.
 
 ## Run it
 
@@ -12,7 +12,7 @@ A tiny Node 22 program that reverses every line of its input, code point by code
 node main.ts
 ```
 
-That reads the one file in `/input` and writes each line reversed, with a trailing newline per line, to the matching file in `/output`. An empty input gives an empty output file.
+Reads the one `/input` file and writes each reversed line, LF-terminated, to the matching `/output` file. Empty input, empty output.
 
 ## License
 
